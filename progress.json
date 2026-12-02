@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
+  "lastUpdated": "2026-12-02T22:33:00+05:30",
+  "summary": {
+    "total": 1,
+    "solved": 1,
+    "pendingVerification": 0,
+    "byDifficulty": {
+      "Easy": 1,
+      "Medium": 0,
+      "Hard": 0
+    },
+    "byTopic": {
+      "Arrays": 1
+    }
+  },
+  "problems": [
+    {
+      "number": 1480,
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "url": "https://leetcode.com/problems/running-sum-of-1d-array/description/",
+      "difficulty": "Easy",
+      "topic": "Arrays",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "filePath": "Arrays/1480_RunningSumOf1dArray.java",
+      "updatedAt": "2026-12-02"
+    }
+  ]
+}
