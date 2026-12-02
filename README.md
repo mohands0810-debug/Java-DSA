@@ -1,17 +1,28 @@
-# Java DSA Journey
+# Java DSA
 
-Curated LeetCode Data Structures & Algorithms solutions in Java with time/space complexity analysis and progress tracking.
+![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
+![Solved](https://img.shields.io/badge/Solved-1-brightgreen?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
-## Progress Statistics
+A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
+
+---
+
+## Progress Summary
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Problems** | 1 |
+| **Total Tracked** | 1 |
 | **Solved (Accepted)** | 1 |
 | **Pending Verification** | 0 |
-| **Easy** | 1 |
-| **Medium** | 0 |
-| **Hard** | 0 |
+
+### By Difficulty
+
+| Difficulty | Count |
+| :--- | :---: |
+| Easy | 1 |
+| Medium | 0 |
+| Hard | 0 |
 
 ### By Topic
 
@@ -19,8 +30,33 @@ Curated LeetCode Data Structures & Algorithms solutions in Java with time/space 
 | :--- | :---: |
 | Arrays | 1 |
 
-## Solved & Tracked Problems
+---
 
-| # | Title | Topic | Difficulty | Status | Time | Space | Solution |
+## Problem Index
+
+| # | Problem | Topic | Difficulty | Status | Time | Space | Solution |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [1480_RunningSumOf1dArray.java](Arrays/1480_RunningSumOf1dArray.java) |
+| 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1480_RunningSumOf1dArray.java`](Arrays/1480_RunningSumOf1dArray.java) |
+
+---
+
+## Repository Structure
+
+```text
+Java-DSA/
+├── Arrays/
+│   └── 1480_RunningSumOf1dArray.java
+├── progress.json
+├── README.md
+└── LICENSE
+```
+
+## Conventions
+
+- **Naming:** Solutions are grouped by primary DSA topic using `<Number>_<PascalCaseTitle>.java`.
+- **Documentation:** Each solution includes a Javadoc header with problem metadata, approach summary, and time/auxiliary space complexity.
+- **Progress Tracking:** Problem counts and metadata are maintained in [`progress.json`](progress.json).
+
+---
+
+Licensed under the [MIT License](LICENSE).
