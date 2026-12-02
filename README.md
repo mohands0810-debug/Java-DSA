@@ -1,6 +1,6 @@
 # Java DSA Journey
 
-Automated LeetCode Java solutions and progress tracker, synchronized directly with GitHub via Antigravity.
+Curated LeetCode Data Structures & Algorithms solutions in Java with time/space complexity analysis and progress tracking.
 
 ## Progress Statistics
 
