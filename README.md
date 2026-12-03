@@ -1,7 +1,7 @@
 # Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-1-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-2-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -12,15 +12,15 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 1 |
-| **Solved (Accepted)** | 1 |
+| **Total Tracked** | 2 |
+| **Solved (Accepted)** | 2 |
 | **Pending Verification** | 0 |
 
 ### By Difficulty
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 1 |
+| Easy | 2 |
 | Medium | 0 |
 | Hard | 0 |
 
@@ -28,7 +28,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Topic | Count |
 | :--- | :---: |
-| Arrays | 1 |
+| Arrays | 2 |
 
 ---
 
@@ -37,6 +37,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | # | Problem | Topic | Difficulty | Status | Time | Space | Solution |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1480_RunningSumOf1dArray.java`](Arrays/1480_RunningSumOf1dArray.java) |
+| 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/description/) | Arrays | Easy | Solved | `O(m * n)` | `O(1)` | [`1672_RichestCustomerWealth.java`](Arrays/1672_RichestCustomerWealth.java) |
 
 ---
 
@@ -45,7 +46,8 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 ```text
 Java-DSA/
 ├── Arrays/
-│   └── 1480_RunningSumOf1dArray.java
+│   ├── 1480_RunningSumOf1dArray.java
+│   └── 1672_RichestCustomerWealth.java
 ├── progress.json
 ├── README.md
 └── LICENSE
