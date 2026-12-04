@@ -4,7 +4,7 @@
  * Link:       https://leetcode.com/problems/number-of-good-pairs/description/
  * Difficulty: Easy
  * Topic:      Hashing (Frequency Counting)
- * Status:     Pending Verification
+ * Status:     Solved (49/49 testcases passed | 0 ms | 42.45 MB)
  *
  * Approach:
  *   Maintain a frequency array of size 101 (matching 1 <= nums[i] <= 100).

@@ -1,7 +1,7 @@
 # Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-2-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-3-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -13,8 +13,8 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | Metric | Count |
 | :--- | :---: |
 | **Total Tracked** | 3 |
-| **Solved (Accepted)** | 2 |
-| **Pending Verification** | 1 |
+| **Solved (Accepted)** | 3 |
+| **Pending Verification** | 0 |
 
 ### By Difficulty
 
@@ -39,7 +39,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1480_RunningSumOf1dArray.java`](Arrays/1480_RunningSumOf1dArray.java) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/description/) | Arrays | Easy | Solved | `O(m * n)` | `O(1)` | [`1672_RichestCustomerWealth.java`](Arrays/1672_RichestCustomerWealth.java) |
-| 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/description/) | Hashing | Easy | Pending Verification | `O(n)` | `O(1)` | [`1512_NumberOfGoodPairs.java`](Hashing/1512_NumberOfGoodPairs.java) |
+| 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/description/) | Hashing | Easy | Solved | `O(n)` | `O(1)` | [`1512_NumberOfGoodPairs.java`](Hashing/1512_NumberOfGoodPairs.java) |
 
 ---
 
