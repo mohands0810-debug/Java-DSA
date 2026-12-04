@@ -12,15 +12,15 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 2 |
+| **Total Tracked** | 3 |
 | **Solved (Accepted)** | 2 |
-| **Pending Verification** | 0 |
+| **Pending Verification** | 1 |
 
 ### By Difficulty
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 2 |
+| Easy | 3 |
 | Medium | 0 |
 | Hard | 0 |
 
@@ -29,6 +29,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | Topic | Count |
 | :--- | :---: |
 | Arrays | 2 |
+| Hashing | 1 |
 
 ---
 
@@ -38,6 +39,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1480_RunningSumOf1dArray.java`](Arrays/1480_RunningSumOf1dArray.java) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/description/) | Arrays | Easy | Solved | `O(m * n)` | `O(1)` | [`1672_RichestCustomerWealth.java`](Arrays/1672_RichestCustomerWealth.java) |
+| 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/description/) | Hashing | Easy | Pending Verification | `O(n)` | `O(1)` | [`1512_NumberOfGoodPairs.java`](Hashing/1512_NumberOfGoodPairs.java) |
 
 ---
 
@@ -48,6 +50,8 @@ Java-DSA/
 ├── Arrays/
 │   ├── 1480_RunningSumOf1dArray.java
 │   └── 1672_RichestCustomerWealth.java
+├── Hashing/
+│   └── 1512_NumberOfGoodPairs.java
 ├── progress.json
 ├── README.md
 └── LICENSE

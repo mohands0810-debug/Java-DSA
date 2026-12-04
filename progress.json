@@ -1,17 +1,18 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-03T22:24:27+05:30",
+  "lastUpdated": "2026-12-04T23:41:54+05:30",
   "summary": {
-    "total": 2,
+    "total": 3,
     "solved": 2,
-    "pendingVerification": 0,
+    "pendingVerification": 1,
     "byDifficulty": {
-      "Easy": 2,
+      "Easy": 3,
       "Medium": 0,
       "Hard": 0
     },
     "byTopic": {
-      "Arrays": 2
+      "Arrays": 2,
+      "Hashing": 1
     }
   },
   "problems": [
@@ -40,6 +41,19 @@
       "spaceComplexity": "O(1)",
       "filePath": "Arrays/1672_RichestCustomerWealth.java",
       "updatedAt": "2026-12-03"
+    },
+    {
+      "number": 1512,
+      "title": "Number of Good Pairs",
+      "slug": "number-of-good-pairs",
+      "url": "https://leetcode.com/problems/number-of-good-pairs/description/",
+      "difficulty": "Easy",
+      "topic": "Hashing",
+      "status": "Pending Verification",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "filePath": "Hashing/1512_NumberOfGoodPairs.java",
+      "updatedAt": "2026-12-04"
     }
   ]
 }
