@@ -1,7 +1,7 @@
 # Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-3-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-4-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -12,15 +12,15 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 3 |
-| **Solved (Accepted)** | 3 |
+| **Total Tracked** | 4 |
+| **Solved (Accepted)** | 4 |
 | **Pending Verification** | 0 |
 
 ### By Difficulty
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 3 |
+| Easy | 4 |
 | Medium | 0 |
 | Hard | 0 |
 
@@ -28,7 +28,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Topic | Count |
 | :--- | :---: |
-| Arrays | 2 |
+| Arrays | 3 |
 | Hashing | 1 |
 
 ---
@@ -40,6 +40,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1480_RunningSumOf1dArray.java`](Arrays/1480_RunningSumOf1dArray.java) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/description/) | Arrays | Easy | Solved | `O(m * n)` | `O(1)` | [`1672_RichestCustomerWealth.java`](Arrays/1672_RichestCustomerWealth.java) |
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/description/) | Hashing | Easy | Solved | `O(n)` | `O(1)` | [`1512_NumberOfGoodPairs.java`](Hashing/1512_NumberOfGoodPairs.java) |
+| 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1431_KidsWithTheGreatestNumberOfCandies.java`](Arrays/1431_KidsWithTheGreatestNumberOfCandies.java) |
 
 ---
 
@@ -48,6 +49,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 ```text
 Java-DSA/
 ├── Arrays/
+│   ├── 1431_KidsWithTheGreatestNumberOfCandies.java
 │   ├── 1480_RunningSumOf1dArray.java
 │   └── 1672_RichestCustomerWealth.java
 ├── Hashing/

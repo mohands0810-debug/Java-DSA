@@ -1,17 +1,17 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-04T23:41:54+05:30",
+  "lastUpdated": "2026-12-05T23:54:36+05:30",
   "summary": {
-    "total": 3,
-    "solved": 3,
+    "total": 4,
+    "solved": 4,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 3,
+      "Easy": 4,
       "Medium": 0,
       "Hard": 0
     },
     "byTopic": {
-      "Arrays": 2,
+      "Arrays": 3,
       "Hashing": 1
     }
   },
@@ -54,6 +54,19 @@
       "spaceComplexity": "O(1)",
       "filePath": "Hashing/1512_NumberOfGoodPairs.java",
       "updatedAt": "2026-12-04"
+    },
+    {
+      "number": 1431,
+      "title": "Kids With the Greatest Number of Candies",
+      "slug": "kids-with-the-greatest-number-of-candies",
+      "url": "https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/description/",
+      "difficulty": "Easy",
+      "topic": "Arrays",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "filePath": "Arrays/1431_KidsWithTheGreatestNumberOfCandies.java",
+      "updatedAt": "2026-12-05"
     }
   ]
 }
