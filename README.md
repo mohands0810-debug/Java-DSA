@@ -20,8 +20,8 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 4 |
-| Medium | 0 |
+| Easy | 3 |
+| Medium | 1 |
 | Hard | 1 |
 
 ### By Topic
@@ -40,7 +40,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1480_RunningSumOf1dArray.java`](Arrays/1480_RunningSumOf1dArray.java) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/description/) | Arrays | Easy | Solved | `O(m * n)` | `O(1)` | [`1672_RichestCustomerWealth.java`](Arrays/1672_RichestCustomerWealth.java) |
-| 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/description/) | Hashing | Easy | Solved | `O(n)` | `O(1)` | [`1512_NumberOfGoodPairs.java`](Hashing/1512_NumberOfGoodPairs.java) |
+| 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/description/) | Hashing | Medium | Solved | `O(n)` | `O(1)` | [`1512_NumberOfGoodPairs.java`](Hashing/1512_NumberOfGoodPairs.java) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1431_KidsWithTheGreatestNumberOfCandies.java`](Arrays/1431_KidsWithTheGreatestNumberOfCandies.java) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | TwoPointers | Hard | Solved | `O(n)` | `O(1)` | [`42_TrappingRainWater.java`](TwoPointers/42_TrappingRainWater.java) |
 

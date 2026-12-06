@@ -6,8 +6,8 @@
     "solved": 5,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 4,
-      "Medium": 0,
+      "Easy": 3,
+      "Medium": 1,
       "Hard": 1
     },
     "byTopic": {
@@ -48,7 +48,7 @@
       "title": "Number of Good Pairs",
       "slug": "number-of-good-pairs",
       "url": "https://leetcode.com/problems/number-of-good-pairs/description/",
-      "difficulty": "Easy",
+      "difficulty": "Medium",
       "topic": "Hashing",
       "status": "Solved",
       "timeComplexity": "O(n)",

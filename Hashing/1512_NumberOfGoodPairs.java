@@ -2,7 +2,7 @@
  * LeetCode 1512. Number of Good Pairs
  *
  * Link:       https://leetcode.com/problems/number-of-good-pairs/description/
- * Difficulty: Easy
+ * Difficulty: Medium
  * Topic:      Hashing (Frequency Counting)
  * Status:     Solved (49/49 testcases passed | 0 ms | 42.45 MB)
  *
