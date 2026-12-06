@@ -1,7 +1,7 @@
 # Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-4-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-5-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -12,8 +12,8 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 4 |
-| **Solved (Accepted)** | 4 |
+| **Total Tracked** | 5 |
+| **Solved (Accepted)** | 5 |
 | **Pending Verification** | 0 |
 
 ### By Difficulty
@@ -22,7 +22,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | :--- | :---: |
 | Easy | 4 |
 | Medium | 0 |
-| Hard | 0 |
+| Hard | 1 |
 
 ### By Topic
 
@@ -30,6 +30,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | :--- | :---: |
 | Arrays | 3 |
 | Hashing | 1 |
+| TwoPointers | 1 |
 
 ---
 
@@ -41,6 +42,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/description/) | Arrays | Easy | Solved | `O(m * n)` | `O(1)` | [`1672_RichestCustomerWealth.java`](Arrays/1672_RichestCustomerWealth.java) |
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/description/) | Hashing | Easy | Solved | `O(n)` | `O(1)` | [`1512_NumberOfGoodPairs.java`](Hashing/1512_NumberOfGoodPairs.java) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1431_KidsWithTheGreatestNumberOfCandies.java`](Arrays/1431_KidsWithTheGreatestNumberOfCandies.java) |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | TwoPointers | Hard | Solved | `O(n)` | `O(1)` | [`42_TrappingRainWater.java`](TwoPointers/42_TrappingRainWater.java) |
 
 ---
 
@@ -54,6 +56,8 @@ Java-DSA/
 │   └── 1672_RichestCustomerWealth.java
 ├── Hashing/
 │   └── 1512_NumberOfGoodPairs.java
+├── TwoPointers/
+│   └── 42_TrappingRainWater.java
 ├── progress.json
 ├── README.md
 └── LICENSE

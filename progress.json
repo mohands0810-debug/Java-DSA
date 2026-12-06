@@ -1,18 +1,19 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-05T23:54:36+05:30",
+  "lastUpdated": "2026-12-06T22:43:52+05:30",
   "summary": {
-    "total": 4,
-    "solved": 4,
+    "total": 5,
+    "solved": 5,
     "pendingVerification": 0,
     "byDifficulty": {
       "Easy": 4,
       "Medium": 0,
-      "Hard": 0
+      "Hard": 1
     },
     "byTopic": {
       "Arrays": 3,
-      "Hashing": 1
+      "Hashing": 1,
+      "TwoPointers": 1
     }
   },
   "problems": [
@@ -67,6 +68,19 @@
       "spaceComplexity": "O(1)",
       "filePath": "Arrays/1431_KidsWithTheGreatestNumberOfCandies.java",
       "updatedAt": "2026-12-05"
+    },
+    {
+      "number": 42,
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "url": "https://leetcode.com/problems/trapping-rain-water/",
+      "difficulty": "Hard",
+      "topic": "TwoPointers",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "filePath": "TwoPointers/42_TrappingRainWater.java",
+      "updatedAt": "2026-12-06"
     }
   ]
 }
