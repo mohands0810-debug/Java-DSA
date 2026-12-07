@@ -1,17 +1,17 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-06T22:43:52+05:30",
+  "lastUpdated": "2026-12-07T21:05:56+05:30",
   "summary": {
-    "total": 5,
-    "solved": 5,
+    "total": 6,
+    "solved": 6,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 3,
+      "Easy": 4,
       "Medium": 1,
       "Hard": 1
     },
     "byTopic": {
-      "Arrays": 3,
+      "Arrays": 4,
       "Hashing": 1,
       "TwoPointers": 1
     }
@@ -81,6 +81,19 @@
       "spaceComplexity": "O(1)",
       "filePath": "TwoPointers/42_TrappingRainWater.java",
       "updatedAt": "2026-12-06"
+    },
+    {
+      "number": 1929,
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "url": "https://leetcode.com/problems/concatenation-of-array/description/",
+      "difficulty": "Easy",
+      "topic": "Arrays",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "filePath": "Arrays/1929_ConcatenationOfArray.java",
+      "updatedAt": "2026-12-07"
     }
   ]
 }

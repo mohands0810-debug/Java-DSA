@@ -1,7 +1,7 @@
 # Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-5-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-6-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -12,15 +12,15 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 5 |
-| **Solved (Accepted)** | 5 |
+| **Total Tracked** | 6 |
+| **Solved (Accepted)** | 6 |
 | **Pending Verification** | 0 |
 
 ### By Difficulty
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 3 |
+| Easy | 4 |
 | Medium | 1 |
 | Hard | 1 |
 
@@ -28,7 +28,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Topic | Count |
 | :--- | :---: |
-| Arrays | 3 |
+| Arrays | 4 |
 | Hashing | 1 |
 | TwoPointers | 1 |
 
@@ -43,6 +43,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/description/) | Hashing | Medium | Solved | `O(n)` | `O(1)` | [`1512_NumberOfGoodPairs.java`](Hashing/1512_NumberOfGoodPairs.java) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1431_KidsWithTheGreatestNumberOfCandies.java`](Arrays/1431_KidsWithTheGreatestNumberOfCandies.java) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | TwoPointers | Hard | Solved | `O(n)` | `O(1)` | [`42_TrappingRainWater.java`](TwoPointers/42_TrappingRainWater.java) |
+| 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1929_ConcatenationOfArray.java`](Arrays/1929_ConcatenationOfArray.java) |
 
 ---
 
@@ -53,7 +54,8 @@ Java-DSA/
 ├── Arrays/
 │   ├── 1431_KidsWithTheGreatestNumberOfCandies.java
 │   ├── 1480_RunningSumOf1dArray.java
-│   └── 1672_RichestCustomerWealth.java
+│   ├── 1672_RichestCustomerWealth.java
+│   └── 1929_ConcatenationOfArray.java
 ├── Hashing/
 │   └── 1512_NumberOfGoodPairs.java
 ├── TwoPointers/
