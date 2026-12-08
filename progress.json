@@ -1,18 +1,18 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-07T21:05:56+05:30",
+  "lastUpdated": "2026-12-08T21:54:06+05:30",
   "summary": {
-    "total": 6,
-    "solved": 6,
+    "total": 7,
+    "solved": 7,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 4,
+      "Easy": 5,
       "Medium": 1,
       "Hard": 1
     },
     "byTopic": {
       "Arrays": 4,
-      "Hashing": 1,
+      "Hashing": 2,
       "TwoPointers": 1
     }
   },
@@ -94,6 +94,19 @@
       "spaceComplexity": "O(1)",
       "filePath": "Arrays/1929_ConcatenationOfArray.java",
       "updatedAt": "2026-12-07"
+    },
+    {
+      "number": 217,
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "url": "https://leetcode.com/problems/contains-duplicate/",
+      "difficulty": "Easy",
+      "topic": "Hashing",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)",
+      "filePath": "Hashing/217_ContainsDuplicate.java",
+      "updatedAt": "2026-12-08"
     }
   ]
 }

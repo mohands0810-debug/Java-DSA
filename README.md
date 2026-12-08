@@ -1,7 +1,7 @@
 # Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-6-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-7-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -12,15 +12,15 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 6 |
-| **Solved (Accepted)** | 6 |
+| **Total Tracked** | 7 |
+| **Solved (Accepted)** | 7 |
 | **Pending Verification** | 0 |
 
 ### By Difficulty
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 4 |
+| Easy | 5 |
 | Medium | 1 |
 | Hard | 1 |
 
@@ -29,7 +29,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | Topic | Count |
 | :--- | :---: |
 | Arrays | 4 |
-| Hashing | 1 |
+| Hashing | 2 |
 | TwoPointers | 1 |
 
 ---
@@ -44,6 +44,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1431_KidsWithTheGreatestNumberOfCandies.java`](Arrays/1431_KidsWithTheGreatestNumberOfCandies.java) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | TwoPointers | Hard | Solved | `O(n)` | `O(1)` | [`42_TrappingRainWater.java`](TwoPointers/42_TrappingRainWater.java) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1929_ConcatenationOfArray.java`](Arrays/1929_ConcatenationOfArray.java) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Hashing | Easy | Solved | `O(n)` | `O(n)` | [`217_ContainsDuplicate.java`](Hashing/217_ContainsDuplicate.java) |
 
 ---
 
@@ -57,7 +58,8 @@ Java-DSA/
 │   ├── 1672_RichestCustomerWealth.java
 │   └── 1929_ConcatenationOfArray.java
 ├── Hashing/
-│   └── 1512_NumberOfGoodPairs.java
+│   ├── 1512_NumberOfGoodPairs.java
+│   └── 217_ContainsDuplicate.java
 ├── TwoPointers/
 │   └── 42_TrappingRainWater.java
 ├── progress.json
