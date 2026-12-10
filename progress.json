@@ -1,19 +1,19 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-09T19:51:42+05:30",
+  "lastUpdated": "2026-12-10T23:53:56+05:30",
   "summary": {
-    "total": 8,
-    "solved": 8,
+    "total": 9,
+    "solved": 9,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 6,
+      "Easy": 7,
       "Medium": 1,
       "Hard": 1
     },
     "byTopic": {
       "Arrays": 4,
       "Hashing": 2,
-      "Strings": 1,
+      "Strings": 2,
       "TwoPointers": 1
     }
   },
@@ -121,6 +121,19 @@
       "spaceComplexity": "O(n)",
       "filePath": "Strings/125_ValidPalindrome.java",
       "updatedAt": "2026-12-09"
+    },
+    {
+      "number": 242,
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "url": "https://leetcode.com/problems/valid-anagram/description/",
+      "difficulty": "Easy",
+      "topic": "Strings",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "filePath": "Strings/242_ValidAnagram.java",
+      "updatedAt": "2026-12-10"
     }
   ]
 }

@@ -1,7 +1,7 @@
 # Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-8-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-9-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -12,15 +12,15 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 8 |
-| **Solved (Accepted)** | 8 |
+| **Total Tracked** | 9 |
+| **Solved (Accepted)** | 9 |
 | **Pending Verification** | 0 |
 
 ### By Difficulty
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 6 |
+| Easy | 7 |
 | Medium | 1 |
 | Hard | 1 |
 
@@ -30,7 +30,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | :--- | :---: |
 | Arrays | 4 |
 | Hashing | 2 |
-| Strings | 1 |
+| Strings | 2 |
 | TwoPointers | 1 |
 
 ---
@@ -47,6 +47,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`1929_ConcatenationOfArray.java`](Arrays/1929_ConcatenationOfArray.java) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Hashing | Easy | Solved | `O(n)` | `O(n)` | [`217_ContainsDuplicate.java`](Hashing/217_ContainsDuplicate.java) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/description/) | Strings | Easy | Solved | `O(n)` | `O(n)` | [`125_ValidPalindrome.java`](Strings/125_ValidPalindrome.java) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/description/) | Strings | Easy | Solved | `O(n)` | `O(1)` | [`242_ValidAnagram.java`](Strings/242_ValidAnagram.java) |
 
 ---
 
@@ -63,7 +64,8 @@ Java-DSA/
 │   ├── 1512_NumberOfGoodPairs.java
 │   └── 217_ContainsDuplicate.java
 ├── Strings/
-│   └── 125_ValidPalindrome.java
+│   ├── 125_ValidPalindrome.java
+│   └── 242_ValidAnagram.java
 ├── TwoPointers/
 │   └── 42_TrappingRainWater.java
 ├── progress.json
