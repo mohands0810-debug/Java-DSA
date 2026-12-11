@@ -1,18 +1,18 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-10T23:53:56+05:30",
+  "lastUpdated": "2026-12-11T23:51:04+05:30",
   "summary": {
-    "total": 9,
-    "solved": 9,
+    "total": 10,
+    "solved": 10,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 7,
+      "Easy": 8,
       "Medium": 1,
       "Hard": 1
     },
     "byTopic": {
       "Arrays": 4,
-      "Hashing": 2,
+      "Hashing": 3,
       "Strings": 2,
       "TwoPointers": 1
     }
@@ -134,6 +134,19 @@
       "spaceComplexity": "O(1)",
       "filePath": "Strings/242_ValidAnagram.java",
       "updatedAt": "2026-12-10"
+    },
+    {
+      "number": 1,
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "url": "https://leetcode.com/problems/two-sum/",
+      "difficulty": "Easy",
+      "topic": "Hashing",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)",
+      "filePath": "Hashing/1_TwoSum.java",
+      "updatedAt": "2026-12-11"
     }
   ]
 }
