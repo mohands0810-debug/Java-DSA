@@ -1,7 +1,7 @@
 # Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-10-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-11-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -12,15 +12,15 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 10 |
-| **Solved (Accepted)** | 10 |
+| **Total Tracked** | 11 |
+| **Solved (Accepted)** | 11 |
 | **Pending Verification** | 0 |
 
 ### By Difficulty
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 8 |
+| Easy | 9 |
 | Medium | 1 |
 | Hard | 1 |
 
@@ -30,6 +30,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | :--- | :---: |
 | Arrays | 4 |
 | Hashing | 3 |
+| Stack | 1 |
 | Strings | 2 |
 | TwoPointers | 1 |
 
@@ -49,6 +50,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/description/) | Strings | Easy | Solved | `O(n)` | `O(n)` | [`125_ValidPalindrome.java`](Strings/125_ValidPalindrome.java) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/description/) | Strings | Easy | Solved | `O(n)` | `O(1)` | [`242_ValidAnagram.java`](Strings/242_ValidAnagram.java) |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Hashing | Easy | Solved | `O(n)` | `O(n)` | [`1_TwoSum.java`](Hashing/1_TwoSum.java) |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/description/) | Stack | Easy | Solved | `O(n)` | `O(n)` | [`20_ValidParentheses.java`](Stack/20_ValidParentheses.java) |
 
 ---
 
@@ -65,6 +67,8 @@ Java-DSA/
 │   ├── 1512_NumberOfGoodPairs.java
 │   ├── 1_TwoSum.java
 │   └── 217_ContainsDuplicate.java
+├── Stack/
+│   └── 20_ValidParentheses.java
 ├── Strings/
 │   ├── 125_ValidPalindrome.java
 │   └── 242_ValidAnagram.java

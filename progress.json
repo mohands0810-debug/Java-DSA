@@ -1,18 +1,19 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-11T23:51:04+05:30",
+  "lastUpdated": "2026-12-14T22:47:33+05:30",
   "summary": {
-    "total": 10,
-    "solved": 10,
+    "total": 11,
+    "solved": 11,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 8,
+      "Easy": 9,
       "Medium": 1,
       "Hard": 1
     },
     "byTopic": {
       "Arrays": 4,
       "Hashing": 3,
+      "Stack": 1,
       "Strings": 2,
       "TwoPointers": 1
     }
@@ -147,6 +148,19 @@
       "spaceComplexity": "O(n)",
       "filePath": "Hashing/1_TwoSum.java",
       "updatedAt": "2026-12-11"
+    },
+    {
+      "number": 20,
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "url": "https://leetcode.com/problems/valid-parentheses/description/",
+      "difficulty": "Easy",
+      "topic": "Stack",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)",
+      "filePath": "Stack/20_ValidParentheses.java",
+      "updatedAt": "2026-12-14"
     }
   ]
 }
