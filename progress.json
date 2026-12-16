@@ -1,17 +1,18 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-14T22:47:33+05:30",
+  "lastUpdated": "2026-12-16T23:19:36+05:30",
   "summary": {
-    "total": 11,
-    "solved": 11,
+    "total": 12,
+    "solved": 12,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 9,
+      "Easy": 10,
       "Medium": 1,
       "Hard": 1
     },
     "byTopic": {
       "Arrays": 4,
+      "BinarySearch": 1,
       "Hashing": 3,
       "Stack": 1,
       "Strings": 2,
@@ -161,6 +162,19 @@
       "spaceComplexity": "O(n)",
       "filePath": "Stack/20_ValidParentheses.java",
       "updatedAt": "2026-12-14"
+    },
+    {
+      "number": 704,
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "url": "https://leetcode.com/problems/binary-search/description/",
+      "difficulty": "Easy",
+      "topic": "BinarySearch",
+      "status": "Solved",
+      "timeComplexity": "O(log n)",
+      "spaceComplexity": "O(1)",
+      "filePath": "BinarySearch/704_BinarySearch.java",
+      "updatedAt": "2026-12-16"
     }
   ]
 }

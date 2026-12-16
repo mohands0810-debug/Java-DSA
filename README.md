@@ -1,7 +1,7 @@
 # Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-11-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-12-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -12,15 +12,15 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 11 |
-| **Solved (Accepted)** | 11 |
+| **Total Tracked** | 12 |
+| **Solved (Accepted)** | 12 |
 | **Pending Verification** | 0 |
 
 ### By Difficulty
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 9 |
+| Easy | 10 |
 | Medium | 1 |
 | Hard | 1 |
 
@@ -29,6 +29,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | Topic | Count |
 | :--- | :---: |
 | Arrays | 4 |
+| BinarySearch | 1 |
 | Hashing | 3 |
 | Stack | 1 |
 | Strings | 2 |
@@ -51,6 +52,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/description/) | Strings | Easy | Solved | `O(n)` | `O(1)` | [`242_ValidAnagram.java`](Strings/242_ValidAnagram.java) |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Hashing | Easy | Solved | `O(n)` | `O(n)` | [`1_TwoSum.java`](Hashing/1_TwoSum.java) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/description/) | Stack | Easy | Solved | `O(n)` | `O(n)` | [`20_ValidParentheses.java`](Stack/20_ValidParentheses.java) |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search/description/) | BinarySearch | Easy | Solved | `O(log n)` | `O(1)` | [`704_BinarySearch.java`](BinarySearch/704_BinarySearch.java) |
 
 ---
 
@@ -63,6 +65,8 @@ Java-DSA/
 │   ├── 1480_RunningSumOf1dArray.java
 │   ├── 1672_RichestCustomerWealth.java
 │   └── 1929_ConcatenationOfArray.java
+├── BinarySearch/
+│   └── 704_BinarySearch.java
 ├── Hashing/
 │   ├── 1512_NumberOfGoodPairs.java
 │   ├── 1_TwoSum.java
