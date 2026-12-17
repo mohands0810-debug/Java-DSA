@@ -1,7 +1,7 @@
 # Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-12-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-13-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -12,15 +12,15 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 12 |
-| **Solved (Accepted)** | 12 |
+| **Total Tracked** | 13 |
+| **Solved (Accepted)** | 13 |
 | **Pending Verification** | 0 |
 
 ### By Difficulty
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 10 |
+| Easy | 11 |
 | Medium | 1 |
 | Hard | 1 |
 
@@ -28,7 +28,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Topic | Count |
 | :--- | :---: |
-| Arrays | 4 |
+| Arrays | 5 |
 | BinarySearch | 1 |
 | Hashing | 3 |
 | Stack | 1 |
@@ -53,6 +53,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Hashing | Easy | Solved | `O(n)` | `O(n)` | [`1_TwoSum.java`](Hashing/1_TwoSum.java) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/description/) | Stack | Easy | Solved | `O(n)` | `O(n)` | [`20_ValidParentheses.java`](Stack/20_ValidParentheses.java) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/description/) | BinarySearch | Easy | Solved | `O(log n)` | `O(1)` | [`704_BinarySearch.java`](BinarySearch/704_BinarySearch.java) |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`121_BestTimeToBuyAndSellStock.java`](Arrays/121_BestTimeToBuyAndSellStock.java) |
 
 ---
 
@@ -61,6 +62,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 ```text
 Java-DSA/
 ├── Arrays/
+│   ├── 121_BestTimeToBuyAndSellStock.java
 │   ├── 1431_KidsWithTheGreatestNumberOfCandies.java
 │   ├── 1480_RunningSumOf1dArray.java
 │   ├── 1672_RichestCustomerWealth.java

@@ -1,17 +1,17 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-16T23:19:36+05:30",
+  "lastUpdated": "2026-12-17T23:05:53+05:30",
   "summary": {
-    "total": 12,
-    "solved": 12,
+    "total": 13,
+    "solved": 13,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 10,
+      "Easy": 11,
       "Medium": 1,
       "Hard": 1
     },
     "byTopic": {
-      "Arrays": 4,
+      "Arrays": 5,
       "BinarySearch": 1,
       "Hashing": 3,
       "Stack": 1,
@@ -175,6 +175,19 @@
       "spaceComplexity": "O(1)",
       "filePath": "BinarySearch/704_BinarySearch.java",
       "updatedAt": "2026-12-16"
+    },
+    {
+      "number": 121,
+      "title": "Best Time to Buy and Sell Stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/",
+      "difficulty": "Easy",
+      "topic": "Arrays",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "filePath": "Arrays/121_BestTimeToBuyAndSellStock.java",
+      "updatedAt": "2026-12-17"
     }
   ]
 }
