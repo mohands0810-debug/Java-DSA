@@ -1,7 +1,7 @@
 # Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-13-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-14-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -12,15 +12,15 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 13 |
-| **Solved (Accepted)** | 13 |
+| **Total Tracked** | 14 |
+| **Solved (Accepted)** | 14 |
 | **Pending Verification** | 0 |
 
 ### By Difficulty
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 11 |
+| Easy | 12 |
 | Medium | 1 |
 | Hard | 1 |
 
@@ -33,7 +33,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | Hashing | 3 |
 | Stack | 1 |
 | Strings | 2 |
-| TwoPointers | 1 |
+| TwoPointers | 2 |
 
 ---
 
@@ -54,6 +54,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/description/) | Stack | Easy | Solved | `O(n)` | `O(n)` | [`20_ValidParentheses.java`](Stack/20_ValidParentheses.java) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/description/) | BinarySearch | Easy | Solved | `O(log n)` | `O(1)` | [`704_BinarySearch.java`](BinarySearch/704_BinarySearch.java) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/) | Arrays | Easy | Solved | `O(n)` | `O(1)` | [`121_BestTimeToBuyAndSellStock.java`](Arrays/121_BestTimeToBuyAndSellStock.java) |
+| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/description/) | TwoPointers | Easy | Solved | `O(n)` | `O(1)` | [`283_MoveZeroes.java`](TwoPointers/283_MoveZeroes.java) |
 
 ---
 
@@ -79,6 +80,7 @@ Java-DSA/
 │   ├── 125_ValidPalindrome.java
 │   └── 242_ValidAnagram.java
 ├── TwoPointers/
+│   ├── 283_MoveZeroes.java
 │   └── 42_TrappingRainWater.java
 ├── progress.json
 ├── README.md

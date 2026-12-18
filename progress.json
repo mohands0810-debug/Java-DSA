@@ -1,12 +1,12 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-17T23:05:53+05:30",
+  "lastUpdated": "2026-12-18T23:56:14+05:30",
   "summary": {
-    "total": 13,
-    "solved": 13,
+    "total": 14,
+    "solved": 14,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 11,
+      "Easy": 12,
       "Medium": 1,
       "Hard": 1
     },
@@ -16,7 +16,7 @@
       "Hashing": 3,
       "Stack": 1,
       "Strings": 2,
-      "TwoPointers": 1
+      "TwoPointers": 2
     }
   },
   "problems": [
@@ -188,6 +188,19 @@
       "spaceComplexity": "O(1)",
       "filePath": "Arrays/121_BestTimeToBuyAndSellStock.java",
       "updatedAt": "2026-12-17"
+    },
+    {
+      "number": 283,
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "url": "https://leetcode.com/problems/move-zeroes/description/",
+      "difficulty": "Easy",
+      "topic": "TwoPointers",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "filePath": "TwoPointers/283_MoveZeroes.java",
+      "updatedAt": "2026-12-18"
     }
   ]
 }
