@@ -1,12 +1,12 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-18T23:56:14+05:30",
+  "lastUpdated": "2026-12-19T23:48:11+05:30",
   "summary": {
-    "total": 14,
-    "solved": 14,
+    "total": 15,
+    "solved": 15,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 12,
+      "Easy": 13,
       "Medium": 1,
       "Hard": 1
     },
@@ -16,7 +16,7 @@
       "Hashing": 3,
       "Stack": 1,
       "Strings": 2,
-      "TwoPointers": 2
+      "TwoPointers": 3
     }
   },
   "problems": [
@@ -201,6 +201,19 @@
       "spaceComplexity": "O(1)",
       "filePath": "TwoPointers/283_MoveZeroes.java",
       "updatedAt": "2026-12-18"
+    },
+    {
+      "number": 344,
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "url": "https://leetcode.com/problems/reverse-string/description/",
+      "difficulty": "Easy",
+      "topic": "TwoPointers",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "filePath": "TwoPointers/344_ReverseString.java",
+      "updatedAt": "2026-12-19"
     }
   ]
 }
