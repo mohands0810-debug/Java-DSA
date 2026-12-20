@@ -1,19 +1,19 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-19T23:48:11+05:30",
+  "lastUpdated": "2026-12-20T23:54:16+05:30",
   "summary": {
-    "total": 15,
-    "solved": 15,
+    "total": 16,
+    "solved": 16,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 13,
+      "Easy": 14,
       "Medium": 1,
       "Hard": 1
     },
     "byTopic": {
       "Arrays": 5,
       "BinarySearch": 1,
-      "Hashing": 3,
+      "Hashing": 4,
       "Stack": 1,
       "Strings": 2,
       "TwoPointers": 3
@@ -214,6 +214,19 @@
       "spaceComplexity": "O(1)",
       "filePath": "TwoPointers/344_ReverseString.java",
       "updatedAt": "2026-12-19"
+    },
+    {
+      "number": 387,
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "url": "https://leetcode.com/problems/first-unique-character-in-a-string/description/",
+      "difficulty": "Easy",
+      "topic": "Hashing",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)",
+      "filePath": "Hashing/387_FirstUniqueCharacterInAString.java",
+      "updatedAt": "2026-12-20"
     }
   ]
 }
