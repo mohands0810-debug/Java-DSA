@@ -1,7 +1,7 @@
-# Java DSA
+![alt text](image.png)# Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-16-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-17-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -12,15 +12,15 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 16 |
-| **Solved (Accepted)** | 16 |
+| **Total Tracked** | 17 |
+| **Solved (Accepted)** | 17 |
 | **Pending Verification** | 0 |
 
 ### By Difficulty
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 14 |
+| Easy | 15 |
 | Medium | 1 |
 | Hard | 1 |
 
@@ -31,6 +31,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | Arrays | 5 |
 | BinarySearch | 1 |
 | Hashing | 4 |
+| Math | 1 |
 | Stack | 1 |
 | Strings | 2 |
 | TwoPointers | 3 |
@@ -57,6 +58,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/description/) | TwoPointers | Easy | Solved | `O(n)` | `O(1)` | [`283_MoveZeroes.java`](TwoPointers/283_MoveZeroes.java) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/description/) | TwoPointers | Easy | Solved | `O(n)` | `O(1)` | [`344_ReverseString.java`](TwoPointers/344_ReverseString.java) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/description/) | Hashing | Easy | Solved | `O(n)` | `O(n)` | [`387_FirstUniqueCharacterInAString.java`](Hashing/387_FirstUniqueCharacterInAString.java) |
+| 268 | [Missing Number](https://leetcode.com/problems/missing-number/description/) | Math | Easy | Solved | `O(n)` | `O(1)` | [`268_MissingNumber.java`](Math/268_MissingNumber.java) |
 
 ---
 
@@ -77,6 +79,8 @@ Java-DSA/
 │   ├── 1_TwoSum.java
 │   ├── 217_ContainsDuplicate.java
 │   └── 387_FirstUniqueCharacterInAString.java
+├── Math/
+│   └── 268_MissingNumber.java
 ├── Stack/
 │   └── 20_ValidParentheses.java
 ├── Strings/

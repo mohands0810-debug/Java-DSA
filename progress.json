@@ -1,12 +1,12 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-20T23:54:16+05:30",
+  "lastUpdated": "2026-12-21T23:14:18+05:30",
   "summary": {
-    "total": 16,
-    "solved": 16,
+    "total": 17,
+    "solved": 17,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 14,
+      "Easy": 15,
       "Medium": 1,
       "Hard": 1
     },
@@ -14,6 +14,7 @@
       "Arrays": 5,
       "BinarySearch": 1,
       "Hashing": 4,
+      "Math": 1,
       "Stack": 1,
       "Strings": 2,
       "TwoPointers": 3
@@ -227,6 +228,19 @@
       "spaceComplexity": "O(n)",
       "filePath": "Hashing/387_FirstUniqueCharacterInAString.java",
       "updatedAt": "2026-12-20"
+    },
+    {
+      "number": 268,
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "url": "https://leetcode.com/problems/missing-number/description/",
+      "difficulty": "Easy",
+      "topic": "Math",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "filePath": "Math/268_MissingNumber.java",
+      "updatedAt": "2026-12-21"
     }
   ]
 }
