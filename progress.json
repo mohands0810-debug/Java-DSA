@@ -1,18 +1,19 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-21T23:14:18+05:30",
+  "lastUpdated": "2026-12-22T23:54:42+05:30",
   "summary": {
-    "total": 17,
-    "solved": 17,
+    "total": 18,
+    "solved": 18,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 15,
+      "Easy": 16,
       "Medium": 1,
       "Hard": 1
     },
     "byTopic": {
       "Arrays": 5,
       "BinarySearch": 1,
+      "BitManipulation": 1,
       "Hashing": 4,
       "Math": 1,
       "Stack": 1,
@@ -241,6 +242,19 @@
       "spaceComplexity": "O(1)",
       "filePath": "Math/268_MissingNumber.java",
       "updatedAt": "2026-12-21"
+    },
+    {
+      "number": 136,
+      "title": "Single Number",
+      "slug": "single-number",
+      "url": "https://leetcode.com/problems/single-number/description/",
+      "difficulty": "Easy",
+      "topic": "BitManipulation",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "filePath": "BitManipulation/136_SingleNumber.java",
+      "updatedAt": "2026-12-22"
     }
   ]
 }
