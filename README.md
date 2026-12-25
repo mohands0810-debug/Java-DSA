@@ -1,7 +1,7 @@
 ![alt text](image.png)# Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-18-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-19-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -12,15 +12,15 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 18 |
-| **Solved (Accepted)** | 18 |
+| **Total Tracked** | 19 |
+| **Solved (Accepted)** | 19 |
 | **Pending Verification** | 0 |
 
 ### By Difficulty
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 16 |
+| Easy | 17 |
 | Medium | 1 |
 | Hard | 1 |
 
@@ -28,7 +28,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Topic | Count |
 | :--- | :---: |
-| Arrays | 5 |
+| Arrays | 6 |
 | BinarySearch | 1 |
 | BitManipulation | 1 |
 | Hashing | 4 |
@@ -61,6 +61,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/description/) | Hashing | Easy | Solved | `O(n)` | `O(n)` | [`387_FirstUniqueCharacterInAString.java`](Hashing/387_FirstUniqueCharacterInAString.java) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/description/) | Math | Easy | Solved | `O(n)` | `O(1)` | [`268_MissingNumber.java`](Math/268_MissingNumber.java) |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/description/) | BitManipulation | Easy | Solved | `O(n)` | `O(1)` | [`136_SingleNumber.java`](BitManipulation/136_SingleNumber.java) |
+| 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/description/) | Arrays | Easy | Solved | `O(n log n)` | `O(log n)` | [`414_ThirdMaximumNumber.java`](Arrays/414_ThirdMaximumNumber.java) |
 
 ---
 
@@ -73,7 +74,8 @@ Java-DSA/
 │   ├── 1431_KidsWithTheGreatestNumberOfCandies.java
 │   ├── 1480_RunningSumOf1dArray.java
 │   ├── 1672_RichestCustomerWealth.java
-│   └── 1929_ConcatenationOfArray.java
+│   ├── 1929_ConcatenationOfArray.java
+│   └── 414_ThirdMaximumNumber.java
 ├── BinarySearch/
 │   └── 704_BinarySearch.java
 ├── BitManipulation/

@@ -1,17 +1,17 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-22T23:54:42+05:30",
+  "lastUpdated": "2026-12-25T22:37:20+05:30",
   "summary": {
-    "total": 18,
-    "solved": 18,
+    "total": 19,
+    "solved": 19,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 16,
+      "Easy": 17,
       "Medium": 1,
       "Hard": 1
     },
     "byTopic": {
-      "Arrays": 5,
+      "Arrays": 6,
       "BinarySearch": 1,
       "BitManipulation": 1,
       "Hashing": 4,
@@ -255,6 +255,19 @@
       "spaceComplexity": "O(1)",
       "filePath": "BitManipulation/136_SingleNumber.java",
       "updatedAt": "2026-12-22"
+    },
+    {
+      "number": 414,
+      "title": "Third Maximum Number",
+      "slug": "third-maximum-number",
+      "url": "https://leetcode.com/problems/third-maximum-number/description/",
+      "difficulty": "Easy",
+      "topic": "Arrays",
+      "status": "Solved",
+      "timeComplexity": "O(n log n)",
+      "spaceComplexity": "O(log n)",
+      "filePath": "Arrays/414_ThirdMaximumNumber.java",
+      "updatedAt": "2026-12-25"
     }
   ]
 }
