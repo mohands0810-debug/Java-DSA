@@ -1,7 +1,7 @@
 ![alt text](image.png)# Java DSA
 
 ![Language](https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk)
-![Solved](https://img.shields.io/badge/Solved-19-brightgreen?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-20-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 A structured collection of **Data Structures & Algorithms** solutions in Java from [LeetCode](https://leetcode.com/), organized by topic with time/space complexity analysis and progress tracking.
@@ -12,15 +12,15 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 
 | Metric | Count |
 | :--- | :---: |
-| **Total Tracked** | 19 |
-| **Solved (Accepted)** | 19 |
+| **Total Tracked** | 20 |
+| **Solved (Accepted)** | 20 |
 | **Pending Verification** | 0 |
 
 ### By Difficulty
 
 | Difficulty | Count |
 | :--- | :---: |
-| Easy | 17 |
+| Easy | 18 |
 | Medium | 1 |
 | Hard | 1 |
 
@@ -35,7 +35,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | Math | 1 |
 | Stack | 1 |
 | Strings | 2 |
-| TwoPointers | 3 |
+| TwoPointers | 4 |
 
 ---
 
@@ -62,6 +62,7 @@ A structured collection of **Data Structures & Algorithms** solutions in Java fr
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/description/) | Math | Easy | Solved | `O(n)` | `O(1)` | [`268_MissingNumber.java`](Math/268_MissingNumber.java) |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/description/) | BitManipulation | Easy | Solved | `O(n)` | `O(1)` | [`136_SingleNumber.java`](BitManipulation/136_SingleNumber.java) |
 | 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/description/) | Arrays | Easy | Solved | `O(n log n)` | `O(log n)` | [`414_ThirdMaximumNumber.java`](Arrays/414_ThirdMaximumNumber.java) |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/) | TwoPointers | Easy | Solved | `O(n)` | `O(1)` | [`26_RemoveDuplicatesFromSortedArray.java`](TwoPointers/26_RemoveDuplicatesFromSortedArray.java) |
 
 ---
 
@@ -93,6 +94,7 @@ Java-DSA/
 │   ├── 125_ValidPalindrome.java
 │   └── 242_ValidAnagram.java
 ├── TwoPointers/
+│   ├── 26_RemoveDuplicatesFromSortedArray.java
 │   ├── 283_MoveZeroes.java
 │   ├── 344_ReverseString.java
 │   └── 42_TrappingRainWater.java

@@ -1,12 +1,12 @@
 {
   "repository": "https://github.com/mohands0810-debug/Java-DSA.git",
-  "lastUpdated": "2026-12-25T22:37:20+05:30",
+  "lastUpdated": "2026-12-26T23:46:05+05:30",
   "summary": {
-    "total": 19,
-    "solved": 19,
+    "total": 20,
+    "solved": 20,
     "pendingVerification": 0,
     "byDifficulty": {
-      "Easy": 17,
+      "Easy": 18,
       "Medium": 1,
       "Hard": 1
     },
@@ -18,7 +18,7 @@
       "Math": 1,
       "Stack": 1,
       "Strings": 2,
-      "TwoPointers": 3
+      "TwoPointers": 4
     }
   },
   "problems": [
@@ -268,6 +268,19 @@
       "spaceComplexity": "O(log n)",
       "filePath": "Arrays/414_ThirdMaximumNumber.java",
       "updatedAt": "2026-12-25"
+    },
+    {
+      "number": 26,
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/",
+      "difficulty": "Easy",
+      "topic": "TwoPointers",
+      "status": "Solved",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "filePath": "TwoPointers/26_RemoveDuplicatesFromSortedArray.java",
+      "updatedAt": "2026-12-26"
     }
   ]
 }
